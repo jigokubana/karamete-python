@@ -1,6 +1,7 @@
 """Drill 01: append notes to a text file with auto-created directory."""
 
 import os
+import sys
 
 
 def append_note(filepath: str, text: str) -> None:
@@ -15,5 +16,10 @@ def append_note(filepath: str, text: str) -> None:
 
 
 if __name__ == "__main__":
-    append_note("tmp_logs/notes.txt", "Первая запись")
-    append_note("tmp_logs/notes.txt", "Вторая запись")
+    if len(sys.argv) < 2:
+        print('Usage: python 01_append_note.py <текст заметки>')
+        sys.exit(1)
+
+    text = " ".join(sys.argv[1:])
+    append_note("tmp_logs/notes.txt", text)
+    print('Сохранено.')
