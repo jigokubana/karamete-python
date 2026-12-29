@@ -1,0 +1,108 @@
+parcel_id,point,status,weight_g
+ P0066 , b2 , ISSUED , 12109 
+P0041,A1,issued,1901
+P0073,B2,issued,7555
+Z1,e7,issued,0
+   ,B2,RETURNED,5
+ X6 , E7 , issued , 12kg 
+P0031,b2,issued,11716
+P0057,A1,issued,17438
+P0040,C3,ISSUED,462
+Q2,f5,returned,30000
+ P0018 , B2 , issued , 22513 
+P0047,D4,returned,9185
+P0028,d4,RETURNED,14954
+P0011,D4,issued,21722
+P0005,C3,issued,22572
+ P0045 , b2 , issued , 8830 
+P0049,B2,ISSUED,7961
+P0036,C3,issued,15646
+P0003,b2,returned,21368
+P0001,B2,returned,8985
+ X2 , E7 , ISSUED , 0 
+P0013,a1,returned,20868
+P0007,A1,returned,19035
+P0030,A1,returned,3587
+P0014,c3,ISSUED,6046
+ P0051 , B2 , issued , 653 
+P0024,C3,issued,2846
+P0065,b2,issued,8428
+Y3,Z9,,19
+P0008,B2,issued,14054
+ P0053 , b2 , issued , 9294 
+P0009,B2,issued,280
+P0059,D4,ISSUED,7504
+P0062,c3,returned,490
+P0029,B2,issued,15951
+ P0055 , C3 , issued , 15547 
+Q1,f5,RETURNED,1
+P0054,B2,returned,21444
+P0069,C3,issued,5355
+P0002,a1,issued,8331
+ Y2 , C3 , PENDING , 20 
+P0074,C3,returned,769
+P0064,a1,returned,5938
+P0068,A1,issued,10479
+X9,E7,ISSUED,1_000
+ X8 , e7 , issued , 1e3 
+P0037,A1,returned,24373
+P0050,C3,issued,17890
+P0023,a1,RETURNED,12786
+P0033,A1,issued,20152
+ p0001 , A1 , issued , 45 
+P0078,a1,issued,24683
+P0042,C3,ISSUED,15277
+P0039,C3,issued,575
+P0058,d4,issued,9187
+ P0032 , A1 , returned , 9553 
+X1,E7,ISSUED,30001
+P0067,c3,issued,19900
+P0063,D4,returned,21696
+P0076,C3,issued,13743
+ X5 , e7 , ISSUED , 2 200 
+P0043,C3,issued,2273
+P0070,D4,issued,8651
+P0019,d4,returned,24899
+P0012,B2,ISSUED,17076
+ P0038 , A1 , returned , 6589 
+X4,e7,issued,1.5
+Q3,G6,issued,00072
+,A1,ISSUED,3
+P0048,b2,issued,14379
+ P0034 , D4 , issued , 10624 
+P0072,B2,issued,3441
+P0079,a1,RETURNED,10486
+P0052,A1,issued,18187
+X7,E7,issued,+5
+ P0025 , c3 , issued , 7217 
+P0056,D4,ISSUED,17215
+P0021,D4,returned,9438
+P0017,b2,issued,3126
+P0026,C3,issued,10586
+ P0016 , C3 , ISSUED , 15961 
+X3,e7,issued,-1
+P0080,B2,issued,21796
+P0077,A1,issued,13793
+Q4,g6,ISSUED,483
+ P0004 , A1 , issued , 7877 
+P0035,B2,returned,17652
+P0060,d4,issued,9807
+X0,E7,ISSUED,
+P0044,D4,returned,23422
+ P0061 , b2 , returned , 20257 
+P0022,D4,returned,3488
+P0046,B2,RETURNED,5005
+P0006,b2,issued,15845
+P0071,C3,returned,12426
+ P0075 , B2 , issued , 11337 
+P0015,c3,RETURNED,24348
+P0010,A1,issued,20594
+Y1,,issued,39
+P0027,b2,issued,12158
+ P0020 , B2 , RETURNED , 9692 
+Z1,A1,returned,500
+P0005,c3,issued,22572
+P0001,A1,returned,1
+P0001,D4,ISSUED,0
+ Q1 , b2 , issued , 751 
+Z1,D4,issued,5
