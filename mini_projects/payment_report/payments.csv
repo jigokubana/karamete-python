@@ -1,0 +1,97 @@
+operation_id,branch,kind,amount_rub
+ A1 , msk , PAID ,0005
+A1,nn,refund,12
+A1,nn,paid,-5
+a1,msk,refund,5
+B2,T1,paid,
+B2, t1 ,Paid,100000
+C3,K2,REFUND,1
+, ,bad,0
+D4, A B ,paid, 001 
+E5,a b,refund,42
+F6,Z,paid,100001
+R34,NN ,Refund,4000
+R34, nn,refund, 19 
+R24, nn, PAID , 19 
+R38,t1,Refund,3.5
+R70,t1,Refund,100
+R40,T10,Refund,100000
+R50,Msk, PAID ,123
+R22,Msk,refund,0012
+R4,t1,Refund, 19 
+R46,NN ,refund,123
+R9,t1,refund,123
+R24,T2, PAID ,0012
+R13,T2,refund, 19 
+R16,T10,Refund,4000
+R71,T2,refund,100
+R46,T10, PAID ,9
+R6,NN ,refund,1
+R55,T10,Refund,+7
+R33,T2, PAID ,123
+R27, nn, PAID ,100000
+R35,NN ,Refund,100000
+R10,NN ,Refund,1
+R15, nn,Refund,+7
+R24, nn,paid,4000
+R57,t1,paid,3.5
+R10,Msk, PAID ,+7
+R29,Msk,paid,3.5
+R11,NN ,paid,0012
+R39,t1,Refund,9
+R0,NN ,paid,+7
+R45,NN , PAID , 19 
+R25,T10,refund,1
+R17,NN , PAID ,3.5
+R52,T2,refund,100000
+R40,T10,paid,4000
+R19,Msk,refund,4000
+R38,NN ,paid,123
+R9, nn,paid,4000
+R12,Msk,paid,123
+R1,Msk, PAID ,1
+R16,T2,refund,1
+R63,Msk, PAID ,100
+R36,T10,refund,100000
+R42,T2, PAID ,+7
+R35,T2, PAID ,3.5
+R45,NN ,paid,1
+R70,T10,paid,+7
+R4,Msk,paid,3.5
+R45,NN ,paid,1
+R3,Msk, PAID ,+7
+R5,NN ,Refund,100
+R63,T10,paid,0012
+R53,T10, PAID ,0012
+R19,t1,paid,3.5
+R26,NN ,refund,1
+R36, nn,refund, 19 
+R34,T2,refund,1
+R25,Msk,Refund,4000
+R54, nn, PAID ,9
+R42,T2,paid,100000
+R21,t1, PAID ,+7
+R64,t1,refund,9
+R11,t1,paid,123
+R6,NN ,paid,100000
+R47,T2,Refund,4000
+R45,T10,refund,3.5
+R6,Msk,Refund,4000
+R48,Msk,paid,1
+R30,t1,paid, 19 
+R18,T2,Refund, 19 
+R9,NN ,Refund,9
+R20, nn,refund,100
+R26, nn,paid,9
+R6, nn,Refund,123
+R71,NN , PAID ,123
+R39,T2, PAID ,100
+R51,NN ,Refund,4000
+R34,NN ,Refund,3.5
+R63,T2, PAID ,0012
+R6,t1,Refund,9
+R26,t1,refund,0012
+R62,T10,paid,1
+R61,Msk,refund,123
+R5,Msk,paid,0012
+R34,T10, PAID ,1
